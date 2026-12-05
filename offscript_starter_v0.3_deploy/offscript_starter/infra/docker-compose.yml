@@ -1,0 +1,20 @@
+services:
+  db:
+    image: postgres:16
+    container_name: offscript-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: offscript
+      POSTGRES_USER: offscript
+      POSTGRES_PASSWORD: offscript_dev
+    ports:
+      - "5432:5432"
+    volumes:
+      - offscript_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U offscript -d offscript"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+volumes:
+  offscript_pgdata:

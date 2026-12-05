@@ -1,0 +1,344 @@
+{
+  "OSAP01-2B": {
+    "code": "OSAP01-2B",
+    "name": "The Arrival",
+    "area": "Chainpura, Malviya Nagar",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": null,
+    "pets": null,
+    "private": {
+      "address": "81, Akhil Nagar Rd, Chainpura, Malviya Nagar, Jaipur 302017",
+      "maps": "https://share.google/GLGYrLBWuy48k0Ejm",
+      "entry": null,
+      "wifi_name": "airtel0016",
+      "wifi_password": "Somesh78900",
+      "emergency": "Somesh - 9309078900",
+      "extra_contact": null
+    }
+  },
+  "OSBK02-2F": {
+    "code": "OSBK02-2F",
+    "name": "The Flowerhead",
+    "area": "Mukundpura Rd, Ekta Nagar",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "Available",
+    "pets": null,
+    "private": {
+      "address": "The Flower Head, Mukundpura Rd, Sarpanch Ki Dhani, Ekta Nagar, Jaipur 302026",
+      "maps": "https://maps.app.goo.gl/n7T1kDz7MZBk5gYH7",
+      "entry": null,
+      "wifi_name": "Airtel- (name incomplete, confirm)",
+      "wifi_password": "DrD@1234",
+      "emergency": "Mukund ji - +91 91625 46102",
+      "extra_contact": null
+    }
+  },
+  "OSSR03-1B": {
+    "code": "OSSR03-1B",
+    "name": "The Artful Abode",
+    "area": "Sirsi Rd, Panchyawala",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": null,
+    "pets": null,
+    "private": {
+      "address": "C-52, Sirsi Rd, Friends Colony, Panchyawala, Jaipur 302034",
+      "maps": null,
+      "entry": null,
+      "wifi_name": null,
+      "wifi_password": null,
+      "emergency": null,
+      "extra_contact": null
+    }
+  },
+  "OSBK04-1B": {
+    "code": "OSBK04-1B",
+    "name": "The Skyline Nook",
+    "area": "Ajmer Rd, Bhankrota (Uma Aagan)",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "Available",
+    "pets": null,
+    "private": {
+      "address": "Ajmer Rd, Bhankrota, Uma Aagan, 14th floor, flat 1404, G Block",
+      "maps": "https://maps.app.goo.gl/qumrydajureWKo6QA?g_st=ic",
+      "entry": null,
+      "wifi_name": "NOT AVAILABLE",
+      "wifi_password": null,
+      "emergency": "Mukund ji - 9354149186",
+      "extra_contact": null
+    }
+  },
+  "OSCK05-3B": {
+    "code": "OSCK05-3B",
+    "name": "The Gathering House",
+    "area": "Chitrakoot",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": null,
+    "pets": null,
+    "private": {
+      "address": "275, Basement, Plot 3, F Block, Chitrakoot, Jaipur 302021",
+      "maps": null,
+      "entry": null,
+      "wifi_name": null,
+      "wifi_password": null,
+      "emergency": null,
+      "extra_contact": null
+    }
+  },
+  "OSBN06-4B": {
+    "code": "OSBN06-4B",
+    "name": "Casa Aara",
+    "area": "Bapu Nagar",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "1 parking access",
+    "pets": null,
+    "private": {
+      "address": "Mohan Path, Bapu Nagar, Jaipur 302015",
+      "maps": null,
+      "entry": null,
+      "wifi_name": null,
+      "wifi_password": null,
+      "emergency": null,
+      "extra_contact": null
+    }
+  },
+  "OSCS07-6B": {
+    "code": "OSCS07-6B",
+    "name": "Print & Play",
+    "area": "C Scheme, Ashok Nagar",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "2 parking minimum",
+    "pets": null,
+    "private": {
+      "address": "K-23, 4th Floor, T2/T3, Malviya Marg, Panch Batti, C Scheme, Ashok Nagar, Jaipur 302001",
+      "maps": "https://maps.app.goo.gl/KdPEKCVUtHpNXhw9A",
+      "entry": "Enter the building, take the lift to the 4th floor, turn left towards T2/T3. Lock code 000369#",
+      "wifi_name": "ACT118729473594_5g",
+      "wifi_password": "act12345",
+      "emergency": "Ankush Rawat - 8829829440",
+      "extra_contact": null
+    }
+  },
+  "OSCS08-3B": {
+    "code": "OSCS08-3B",
+    "name": "The Coral Nest",
+    "area": "C Scheme, Ashok Nagar",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "2 parking minimum",
+    "pets": null,
+    "private": {
+      "address": "4th Floor, Flat 401, Coral Castle, C Scheme, Ashok Nagar, Jaipur 302001",
+      "maps": "https://maps.app.goo.gl/gh3RhqEjhupi3AZ17",
+      "entry": null,
+      "wifi_name": null,
+      "wifi_password": null,
+      "emergency": "Ankush Rawat - 8829829440",
+      "extra_contact": null
+    }
+  },
+  "OSJP09-1V": {
+    "code": "OSJP09-1V",
+    "name": "The Yellow Mellow House",
+    "area": "Indira Gandhi Nagar Sec 8, Ghati Karolan",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "2 parking minimum",
+    "pets": null,
+    "private": {
+      "address": "Indira Gandhi Nagar Sector-8, Ghati Karolan, Jaipur 302017",
+      "maps": null,
+      "entry": null,
+      "wifi_name": null,
+      "wifi_password": null,
+      "emergency": "Ankush Rawat - 8829829440",
+      "extra_contact": null
+    }
+  },
+  "OSGN10-2B": {
+    "code": "OSGN10-2B",
+    "name": "The Nineth Take",
+    "area": "Golden Leaf, Tonk Rd, Bajaj Nagar",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "Paid parking",
+    "pets": null,
+    "private": {
+      "address": "9th floor, Golden Leaf, 97 Tonk Rd, Jawahar Nagar, Bajaj Nagar, Jaipur 302018",
+      "maps": null,
+      "entry": null,
+      "wifi_name": null,
+      "wifi_password": null,
+      "emergency": "Ankush Rawat - 8829829440",
+      "extra_contact": null
+    }
+  },
+  "OSGN11-1B": {
+    "code": "OSGN11-1B",
+    "name": "The Cloud Nook",
+    "area": "Golden Leaf, Tonk Rd, Bajaj Nagar",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "Paid parking",
+    "pets": null,
+    "private": {
+      "address": "Golden Leaf, 97 Tonk Rd, Jawahar Nagar, Bajaj Nagar, Jaipur 302018 (floor unconfirmed: card says 8th and 9th)",
+      "maps": null,
+      "entry": null,
+      "wifi_name": null,
+      "wifi_password": null,
+      "emergency": "Ankush Rawat - 8829829440",
+      "extra_contact": null
+    }
+  },
+  "OSAR12-3B": {
+    "code": "OSAR12-3B",
+    "name": "Naqsh-e-Jaipur",
+    "area": "Area pending",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "Parking available",
+    "pets": null,
+    "private": {
+      "address": null,
+      "maps": null,
+      "entry": null,
+      "wifi_name": null,
+      "wifi_password": null,
+      "emergency": "Shahida Ma'am - 9829044446",
+      "extra_contact": null
+    }
+  },
+  "OSSR13-2B": {
+    "code": "OSSR13-2B",
+    "name": "The Velvet Edit",
+    "area": "Area pending",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "Parking available",
+    "pets": null,
+    "private": {
+      "address": null,
+      "maps": null,
+      "entry": null,
+      "wifi_name": null,
+      "wifi_password": null,
+      "emergency": "Ankush Rawat - 8829829440",
+      "extra_contact": null
+    }
+  },
+  "OSCD14-1F": {
+    "code": "OSCD14-1F",
+    "name": "The Plot Twist",
+    "area": "Area pending",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "Parking available",
+    "pets": null,
+    "private": {
+      "address": null,
+      "maps": "https://maps.app.goo.gl/m4kkne1wwapGD57c7?g_st=ic",
+      "entry": null,
+      "wifi_name": "Airtel_The Milestone Villa",
+      "wifi_password": "Milesotne@123",
+      "emergency": "Ankush Rawat - 8829829440",
+      "extra_contact": "Caretaker Dinesh Bisnoi - 6377899329"
+    }
+  },
+  "OSDP15-4B": {
+    "code": "OSDP15-4B",
+    "name": "The Mood House",
+    "area": "Shanti Nagar, Durgapura",
+    "check_in": "2 pm",
+    "check_out": "11 am",
+    "parking": "2 car parking spaces",
+    "pets": "allowed",
+    "private": {
+      "address": "Flat No. 2, Second Floor, Plot No. 479, Shanti Nagar, Durgapura, Jaipur",
+      "maps": "https://maps.google.com/?q=26.859308,75.784073",
+      "entry": "Enter the building, take the lift to the 2nd floor, enter the flat lock code 112233#",
+      "wifi_name": "Astro",
+      "wifi_password": "Mansi@12345678#",
+      "emergency": "Ankush Rawat & Team - 8829829440",
+      "extra_contact": null
+    }
+  },
+  "OSCK16-3B": {
+    "code": "OSCK16-3B",
+    "name": "Amber Stay | Sunset Point",
+    "area": "Area pending",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "2 car parking spaces",
+    "pets": null,
+    "private": {
+      "address": null,
+      "maps": null,
+      "entry": null,
+      "wifi_name": "Airtel_Amberhomestay",
+      "wifi_password": "Harendra@12",
+      "emergency": "Ankush Rawat & Team - 8829829440",
+      "extra_contact": null
+    }
+  },
+  "OSUD17-2V": {
+    "code": "OSUD17-2V",
+    "name": "Picholater",
+    "area": "Area pending",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": "2 car parking spaces",
+    "pets": null,
+    "private": {
+      "address": null,
+      "maps": null,
+      "entry": null,
+      "wifi_name": null,
+      "wifi_password": null,
+      "emergency": "Ankush Rawat & Team - 8829829440",
+      "extra_contact": null
+    }
+  },
+  "OSRP18-2B": {
+    "code": "OSRP18-2B",
+    "name": "The Jaipur Detour",
+    "area": "Area pending",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": null,
+    "pets": null,
+    "private": {
+      "address": null,
+      "maps": null,
+      "entry": null,
+      "wifi_name": null,
+      "wifi_password": null,
+      "emergency": "Ankush Rawat & Team - 8829829440",
+      "extra_contact": null
+    }
+  },
+  "OSAR19-4F": {
+    "code": "OSAR19-4F",
+    "name": "Kingsrow",
+    "area": "Area pending",
+    "check_in": "1 pm",
+    "check_out": "11 am",
+    "parking": null,
+    "pets": null,
+    "private": {
+      "address": null,
+      "maps": null,
+      "entry": null,
+      "wifi_name": null,
+      "wifi_password": null,
+      "emergency": "Ankush Rawat & Team - 8829829440",
+      "extra_contact": null
+    }
+  }
+}
